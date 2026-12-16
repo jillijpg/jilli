@@ -215,7 +215,7 @@ html,body{overflow-x:hidden}.about,.about.on{grid-template-columns:1fr!important
  <div class="cats" id="cats">
   <section class="grp"><h3 class="grp-t"><i>01</i>單人寫真</h3><div class="grp-row">
   <div class="cat soon" data-cat="birthday"><span class="cat-cover"><span class="cat-ph">照片位置</span></span><span class="cat-cap"><b>生日寫真</b><small>整理中</small></span></div>
-  <div class="cat soon" data-cat="solo"><span class="cat-cover"><span class="cat-ph">照片位置</span></span><span class="cat-cap"><b>個人寫真</b><small>整理中</small></span></div>
+  <button class="cat" type="button" data-cat="solo" aria-label="個人寫真，共 3 張，點開看全部"><span class="cat-cover"><img src="photos/solo-1-t.jpg" width="640" height="960" loading="lazy" decoding="async" alt="個人寫真首圖：湖上回頭微笑"></span><span class="cat-cap"><b>個人寫真</b><small>3 張</small></span></button>
   <div class="cat soon" data-cat="holiday"><span class="cat-cover"><span class="cat-ph">照片位置</span></span><span class="cat-cap"><b>特殊節日寫真</b><small>整理中</small></span></div>
   </div></section>
   <section class="grp"><h3 class="grp-t"><i>02</i>多人寫真</h3><div class="grp-row">
@@ -227,6 +227,16 @@ html,body{overflow-x:hidden}.about,.about.on{grid-template-columns:1fr!important
   <section class="grp"><h3 class="grp-t"><i>03</i>寵物寫真</h3><div class="grp-row">
   <div class="cat soon" data-cat="pet"><span class="cat-cover"><span class="cat-ph">照片位置</span></span><span class="cat-cap"><b>寵物寫真</b><small>整理中</small></span></div>
   </div></section>
+ </div>
+ <div class="album" id="album-solo" hidden>
+  <button class="back" type="button">← 返回作品列表</button>
+  <h3 class="album-t">個人寫真<small>3 張作品</small></h3>
+  <div class="wall">
+    <button class="ph" type="button" data-i="0" aria-label="放大查看：湖上天鵝船回頭微笑"><img src="photos/solo-1-t.jpg" width="640" height="960" loading="lazy" decoding="async" alt="個人寫真：湖上天鵝船回頭微笑"></button>
+    <button class="ph" type="button" data-i="1" aria-label="放大查看：船邊仰望的特寫"><img src="photos/solo-2-t.jpg" width="640" height="853" loading="lazy" decoding="async" alt="個人寫真：船邊仰望的特寫"></button>
+    <button class="ph" type="button" data-i="2" aria-label="放大查看：白色窗前歪頭微笑"><img src="photos/solo-3-t.jpg" width="640" height="960" loading="lazy" decoding="async" alt="個人寫真：白色窗前歪頭微笑"></button>
+  </div>
+  <button class="back" type="button">← 返回作品列表</button>
  </div>
  <div class="album" id="album-couple" hidden>
   <button class="back" type="button">← 返回作品列表</button>
